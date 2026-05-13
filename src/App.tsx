@@ -21,6 +21,8 @@ import AdminDashboard from "./pages/admin/Dashboard";
 import AdminMothers from "./pages/admin/Mothers";
 import AdminGroups from "./pages/admin/Groups";
 import AdminLeaders from "./pages/admin/Leaders";
+import AdminApplications from "./pages/admin/Applications";
+import AdminReports from "./pages/admin/Reports";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -57,6 +59,8 @@ const AppRoutes = () => (
     <Route path="/admin/mothers" element={<ProtectedRoute allowedRoles={['admin']}><AdminMothers /></ProtectedRoute>} />
     <Route path="/admin/groups" element={<ProtectedRoute allowedRoles={['admin']}><AdminGroups /></ProtectedRoute>} />
     <Route path="/admin/leaders" element={<ProtectedRoute allowedRoles={['admin']}><AdminLeaders /></ProtectedRoute>} />
+    <Route path="/admin/applications" element={<ProtectedRoute allowedRoles={['admin']}><AdminApplications /></ProtectedRoute>} />
+    <Route path="/admin/reports" element={<ProtectedRoute allowedRoles={['admin']}><AdminReports /></ProtectedRoute>} />
     
     <Route path="*" element={<NotFound />} />
   </Routes>
