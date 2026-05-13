@@ -1,0 +1,22 @@
+{
+  "name": "WOW Mom - Bible Study Groups",
+  "short_name": "WOW Mom",
+  "description": "Mother Bible Study Group Management Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDF8F3",
+  "theme_color": "#C4705A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/placeholder.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/placeholder.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
